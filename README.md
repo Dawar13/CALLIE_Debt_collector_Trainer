@@ -118,31 +118,6 @@ git clone <your_repo_url>
 cd callie
 
 1. Install dependencies
-make
-
-
-This installs both Python and Node dependencies.
-
-2. Start backend
-make run-backend
-
-
-Backend runs on http://localhost:8000
-
-3. Start frontend
-make run-frontend
-
-
-Frontend runs on http://localhost:5173
-
- Environment Variables
-
-Create a .env file at the project root with:
-
-GEMINI_API_KEY=your_key_here
-VAPI_PUBLIC_KEY=your_key_here
-VAPI_PRIVATE_KEY=your_key_here
-DEEPGRAM_API_KEY=your_key_here   # optional
 
  Project Structure
 /
